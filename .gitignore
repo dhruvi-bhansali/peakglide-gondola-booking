@@ -1,0 +1,21 @@
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs, temp and backup files
+*.log
+*.tmp
+*.bak
+
+# Local config and secrets (if added later)
+.env
+config.local.php
+
+# Dependencies
+vendor/
+node_modules/
